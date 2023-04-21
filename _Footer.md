@@ -1,4 +1,6 @@
-[PuppyRaeLuna's Beacons Page](https://beacons.ai/puppyraeluna/)
+[PlanetMinecraft Profile](https://www.planetminecraft.com/member/puppyrae/)
+
+[Puppy RaeLuna's YouTube Channel](https://www.youtube.com/@puppyraeluna)
 
 [Github Profile ReadMe](https://github.com/puppyraeluna/puppyraeluna#readme)
 
