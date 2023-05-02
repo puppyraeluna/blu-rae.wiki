@@ -20,6 +20,6 @@ While you can download the pack here on [GitHub](https://github.com/puppyraeluna
 
 # What's in the Pack?
 
-You can view the full list of features in my [ReadMe Documentation](https://github.com/puppyraeluna/blu-rae#readme). 
+Go to the next page, [Pack Features](https://github.com/puppyraeluna/blu-rae/wiki/Blu-RAE-Pack-Features#highlighted-features), for a full list and detailed exploration of what's included in this resource pack. You can also view the list of features in my [ReadMe Documentation](https://github.com/puppyraeluna/blu-rae#readme). 
 
 [![pack-icon-512.png](https://i.postimg.cc/bYn7ZKVQ/pack-icon-512.png)](https://postimg.cc/yWVQ5rHd)
