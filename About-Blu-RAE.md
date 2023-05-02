@@ -12,7 +12,7 @@ The pack utilizes json files and texture inspirations from [VanillaTweaks](https
 
 # Where to Download
 
-While you can download the pack here on GitHub through my releases, you can also download the pack from 2 different websites linked below.
+While you can download the pack here on [GitHub](https://github.com/puppyraeluna/blu-rae/releases) through my releases, you can also download the pack from 2 different websites linked below.
 
 [Blu-RAE on Modrinth](https://modrinth.com/resourcepack/blu-rae)
 
