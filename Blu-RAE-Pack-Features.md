@@ -106,6 +106,7 @@
 
 - Added a Brewing Guide in game when utilizing the Brew Stand
 - Removed the blurred pumpkin face texture when wearing a carved pumpkin and replaced with a blurred blue outline around the edges of the screen for improved visibility while maintaining a visual cue that you're wearing a pumpkin
+- Updated entity textures, especially villagers!
 
 # All Remaining Texture Changes
 
