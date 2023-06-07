@@ -1,5 +1,3 @@
-# About RaeLuna, the pack's creator!
-
 <h1 align="center">Hi 👋, I'm Puppy RaeLuna</h1>
 <h3 align="center">A Minecraft Gamer and Content Creator exploring Resource Pack creations.</h3>
 
