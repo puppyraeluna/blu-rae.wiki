@@ -40,4 +40,14 @@ Lastly, thank you to you for checking out my pack here on GitHub and all of thos
 
 ## Attribution and License
 
-WIP
+If you use my pack in any online posts, video content, and/or live streams, copy and paste the following statement in your content's description box.
+
+> Resource Pack: Blu-RAE by Puppy RaeLuna
+>
+> https://modrinth.com/resourcepack/blu-rae
+>
+> https://www.curseforge.com/minecraft/texture-packs/blu-rae
+
+You don't need to put both the Modrinth and CurseForge link, just link to the site you downloaded this pack from.
+
+This pack is licensed under the [Creative Commons Attribution 4.0 Internation](https://choosealicense.com/licenses/cc-by-4.0/) which allows you to use my pack in any setting, commercial or personal, with attribution.
