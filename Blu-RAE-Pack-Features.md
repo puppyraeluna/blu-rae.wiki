@@ -6,7 +6,7 @@
 
 - Bookshelf
 - Honeycomb Block
-- All Leaves *the biome tint in the leaves are also removed, so regardless of what biome the tree is planted in, the leaves will maintain their color and saturation.*
+- All Leaves
 
 ## Progress Maxed Out
 
