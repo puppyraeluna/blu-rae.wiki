@@ -251,14 +251,14 @@
 </p>
 </details>
 
-## Folders
+# Folders
 
 I made two changes in regards to folders; *grouping similar textures for organization style*, or **Additional Folder Organization**, and *providing alternative textures without impacting base designs*, or **Alternate Texture Folders**.
 
 <details>
 <summary>Additional Folder Organization</summary>
 
-### Additional Folder Organization
+## Additional Folder Organization
 
 This section is important to know for those who want to utilize my pack textures and set up for their own and can't seem to find what they're looking for with the standard (and expected) folder tree setup. To have things consistent across all areas, any block texture placed within its own folder will also have their corresponding model/block/(name).json file in their own folder as well.  
 
@@ -404,7 +404,7 @@ The following textures are placed within their own folders:
 <details>
 <summary>Alternate Texture Folders</summary>
 
-### Alternative Texture Folders
+## Alternative Texture Folders
 
 These folders hold alternative textures that you can utilize instead of the ones already provided. These folders are not rendered in-game so there will be no clash in textures. 
 
